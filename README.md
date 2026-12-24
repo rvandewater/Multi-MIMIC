@@ -265,6 +265,19 @@ still reads a manifest under the old name and renames it to
 
 ## Citing
 
+**This tool.** Every GitHub release of this repository is archived on [Zenodo](https://zenodo.org/); the DOI that
+covers all versions will be added here after the first archived release. GitHub's *Cite this repository* button
+reads [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@software{vandewater2026multimimic,
+  author = {van de Water, Robin},
+  title = {{Multi-MIMIC}: a local multimodal {MIMIC-IV} demo},
+  year = {2026},
+  url = {https://github.com/rvandewater/Multi-MIMIC}
+}
+```
+
 Cite every dataset you use, as its PhysioNet page asks. The citations below are copied from those pages (retrieved 2026-11-13); check the page for the version you use.
 
 **PhysioNet** (every project page asks for this standard citation):
@@ -320,6 +333,200 @@ Cite every dataset you use, as its PhysioNet page asks. The citations below are 
   - Original publication, which the page also asks you to cite: Johnson, A.E.W., Bulgarelli, L., Shen, L. et al. MIMIC-IV, a freely accessible electronic health record dataset. Sci Data 10, 1 (2023). <https://doi.org/10.1038/s41597-022-01899-x>
 - **[MIMIC-IV, version 3.1](https://physionet.org/content/mimiciv/3.1/)**: Johnson, A., Bulgarelli, L., Pollard, T., Gow, B., Moody, B., Horng, S., Celi, L. A., & Mark, R. (2024). MIMIC-IV (version 3.1). PhysioNet. RRID:SCR_007345. <https://doi.org/10.13026/kpb9-mt58>
   - Original publication, which the page also asks you to cite: Johnson, A.E.W., Bulgarelli, L., Shen, L. et al. MIMIC-IV, a freely accessible electronic health record dataset. Sci Data 10, 1 (2023). <https://doi.org/10.1038/s41597-022-01899-x>
+
+**As BibTeX:** every dataset above (each once), the original publications its pages ask for, and PhysioNet.
+
+```bibtex
+@misc{physionet-dp1f-ex47,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Horng, S. and Celi, L. A. and Mark, R.},
+  title = {{MIMIC-IV} Clinical Database Demo},
+  howpublished = {PhysioNet},
+  note = {Version 2.2. RRID:SCR\_007345},
+  year = {2023},
+  doi = {10.13026/dp1f-ex47},
+  url = {https://doi.org/10.13026/dp1f-ex47}
+}
+
+@misc{physionet-jzz5-vs76,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Celi, L. A. and Horng, S. and Mark, R.},
+  title = {{MIMIC-IV}-ED Demo},
+  howpublished = {PhysioNet},
+  note = {Version 2.2. RRID:SCR\_007345},
+  year = {2023},
+  doi = {10.13026/jzz5-vs76},
+  url = {https://doi.org/10.13026/jzz5-vs76}
+}
+
+@misc{physionet-4eqn-kt76,
+  author = {Gow, B. and Pollard, T. and Nathanson, L. A. and Moody, B. and Johnson, A. and Moukheiber, D. and Greenbaum, N. and Berkowitz, S. and Eslami, P. and Herbst, E. and Mark, R. and Horng, S.},
+  title = {{MIMIC-IV}-ECG Demo - Diagnostic Electrocardiogram Matched Subset Demo},
+  howpublished = {PhysioNet},
+  note = {Version 0.1. RRID:SCR\_007345},
+  year = {2022},
+  doi = {10.13026/4eqn-kt76},
+  url = {https://doi.org/10.13026/4eqn-kt76}
+}
+
+@misc{physionet-4nqg-sb35,
+  author = {Gow, B. and Pollard, T. and Nathanson, L. A. and Johnson, A. and Moody, B. and Fernandes, C. and Greenbaum, N. and Waks, J. W. and Eslami, P. and Carbonati, T. and Chaudhari, A. and Herbst, E. and Moukheiber, D. and Berkowitz, S. and Mark, R. and Horng, S.},
+  title = {{MIMIC-IV}-ECG: Diagnostic Electrocardiogram Matched Subset},
+  howpublished = {PhysioNet},
+  note = {Version 1.0. RRID:SCR\_007345},
+  year = {2023},
+  doi = {10.13026/4nqg-sb35},
+  url = {https://doi.org/10.13026/4nqg-sb35}
+}
+
+@misc{physionet-a2mw-f949,
+  author = {Moody, B. and Hao, S. and Gow, B. and Pollard, T. and Zong, W. and Mark, R.},
+  title = {{MIMIC-IV} Waveform Database},
+  howpublished = {PhysioNet},
+  note = {Version 0.1.0. RRID:SCR\_007345},
+  year = {2022},
+  doi = {10.13026/a2mw-f949},
+  url = {https://doi.org/10.13026/a2mw-f949}
+}
+
+@misc{physionet-jsn5-t979,
+  author = {Johnson, A. and Lungren, M. and Peng, Y. and Lu, Z. and Mark, R. and Berkowitz, S. and Horng, S.},
+  title = {{MIMIC-CXR}-JPG - chest radiographs with structured labels},
+  howpublished = {PhysioNet},
+  note = {Version 2.1.0. RRID:SCR\_007345},
+  year = {2024},
+  doi = {10.13026/jsn5-t979},
+  url = {https://doi.org/10.13026/jsn5-t979}
+}
+
+@misc{physionet-307c-mr50,
+  author = {Gow, B. and Pollard, T. and Greenbaum, N. and Moody, B. and Han, A. and Waks, J. W. and Johnson, A. and Herbst, E. and Eslami, P. and Chaudhari, A. and Carbonati, T. and Berkowitz, S. and Mark, R. and Horng, S.},
+  title = {{MIMIC-IV}-Echo: Echocardiogram Matched Subset},
+  howpublished = {PhysioNet},
+  note = {Version 1.0.1. RRID:SCR\_007345},
+  year = {2026},
+  doi = {10.13026/307c-mr50},
+  url = {https://doi.org/10.13026/307c-mr50}
+}
+
+@misc{physionet-1n74-ne17,
+  author = {Johnson, A. and Pollard, T. and Horng, S. and Celi, L. A. and Mark, R.},
+  title = {{MIMIC-IV}-Note: Deidentified free-text clinical notes},
+  howpublished = {PhysioNet},
+  note = {Version 2.2. RRID:SCR\_007345},
+  year = {2023},
+  doi = {10.13026/1n74-ne17},
+  url = {https://doi.org/10.13026/1n74-ne17}
+}
+
+@misc{physionet-c2jt1q,
+  author = {Johnson, A. and Pollard, T. and Mark, R. and Berkowitz, S. and Horng, S.},
+  title = {{MIMIC-CXR} Database},
+  howpublished = {PhysioNet},
+  note = {Version 2.0.0. RRID:SCR\_007345},
+  year = {2019},
+  doi = {10.13026/C2JT1Q},
+  url = {https://doi.org/10.13026/C2JT1Q}
+}
+
+@misc{physionet-jwtp-v091,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Horng, S. and Celi, L. A. and Mark, R.},
+  title = {{MIMIC-IV} Clinical Database Demo},
+  howpublished = {PhysioNet},
+  note = {Version 1.0. RRID:SCR\_007345},
+  year = {2022},
+  doi = {10.13026/jwtp-v091},
+  url = {https://doi.org/10.13026/jwtp-v091}
+}
+
+@misc{physionet-5ntk-km72,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Celi, L. A. and Mark, R. and Horng, S.},
+  title = {{MIMIC-IV}-ED},
+  howpublished = {PhysioNet},
+  note = {Version 2.2. RRID:SCR\_007345},
+  year = {2023},
+  doi = {10.13026/5ntk-km72},
+  url = {https://doi.org/10.13026/5ntk-km72}
+}
+
+@misc{physionet-s6n6-xd98,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Horng, S. and Celi, L. A. and Mark, R.},
+  title = {{MIMIC-IV}},
+  howpublished = {PhysioNet},
+  note = {Version 1.0. RRID:SCR\_007345},
+  year = {2021},
+  doi = {10.13026/s6n6-xd98},
+  url = {https://doi.org/10.13026/s6n6-xd98}
+}
+
+@misc{physionet-7vcr-e114,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Horng, S. and Celi, L. A. and Mark, R.},
+  title = {{MIMIC-IV}},
+  howpublished = {PhysioNet},
+  note = {Version 2.0. RRID:SCR\_007345},
+  year = {2022},
+  doi = {10.13026/7vcr-e114},
+  url = {https://doi.org/10.13026/7vcr-e114}
+}
+
+@misc{physionet-6mm1-ek67,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Horng, S. and Celi, L. A. and Mark, R.},
+  title = {{MIMIC-IV}},
+  howpublished = {PhysioNet},
+  note = {Version 2.2. RRID:SCR\_007345},
+  year = {2023},
+  doi = {10.13026/6mm1-ek67},
+  url = {https://doi.org/10.13026/6mm1-ek67}
+}
+
+@misc{physionet-kpb9-mt58,
+  author = {Johnson, A. and Bulgarelli, L. and Pollard, T. and Gow, B. and Moody, B. and Horng, S. and Celi, L. A. and Mark, R.},
+  title = {{MIMIC-IV}},
+  howpublished = {PhysioNet},
+  note = {Version 3.1. RRID:SCR\_007345},
+  year = {2024},
+  doi = {10.13026/kpb9-mt58},
+  url = {https://doi.org/10.13026/kpb9-mt58}
+}
+
+@article{johnson2023mimiciv,
+  author = {Johnson, Alistair E. W. and Bulgarelli, Lucas and Shen, Lu and Gayles, Alvin and Shammout, Ayad and Horng, Steven and Pollard, Tom J. and Hao, Sicheng and Moody, Benjamin and Gow, Brian and Lehman, Li-wei H. and Celi, Leo A. and Mark, Roger G.},
+  title = {{MIMIC-IV}, a freely accessible electronic health record dataset},
+  journal = {Scientific Data},
+  volume = {10},
+  pages = {1},
+  year = {2023},
+  doi = {10.1038/s41597-022-01899-x}
+}
+
+@article{johnson2019mimiccxr,
+  author = {Johnson, Alistair E. W. and Pollard, Tom J. and Berkowitz, Seth J. and Greenbaum, Nathaniel R. and Lungren, Matthew P. and Deng, Chih-ying and Mark, Roger G. and Horng, Steven},
+  title = {{MIMIC-CXR}, a de-identified publicly available database of chest radiographs with free-text reports},
+  journal = {Scientific Data},
+  volume = {6},
+  pages = {317},
+  year = {2019},
+  doi = {10.1038/s41597-019-0322-0}
+}
+
+@misc{johnson2019mimiccxrjpg,
+  author = {Johnson, A. E. and Pollard, T. J. and Berkowitz, S. and Greenbaum, N. R. and Lungren, M. P. and Deng, C. Y. and Mark, R. G. and Horng, S.},
+  title = {{MIMIC-CXR}: A large publicly available database of labeled chest radiographs},
+  year = {2019},
+  eprint = {1901.07042},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/1901.07042}
+}
+
+@article{pollard2026physionet,
+  author = {Pollard, Tom and Moody, Benjamin and Lehman, Li-wei and Gow, Brian and Fernandes, Chrystinne and Xie, Chen and Johnson, Alistair and Mark, Roger and Heldt, Thomas},
+  title = {{PhysioNet} as a global platform for biomedical research},
+  journal = {Nature Health},
+  volume = {1},
+  number = {8},
+  pages = {792--795},
+  year = {2026},
+  doi = {10.1038/s44360-026-00096-z}
+}
+```
 
 ## Development
 

@@ -1,0 +1,88 @@
+cff-version: 1.2.0
+title: "Multi-MIMIC"
+message: >-
+  If you use this software, please cite it using the metadata from this file, and cite the
+  dataset it processes as listed under references.
+type: software
+authors:
+  - family-names: "van de Water"
+    given-names: "Robin"
+    orcid: "https://orcid.org/0000-0002-2895-4872"
+repository-code: "https://github.com/rvandewater/Multi-MIMIC"
+url: "https://github.com/rvandewater/Multi-MIMIC"
+abstract: >-
+  Multi-MIMIC assembles a local multimodal MIMIC-IV demo: the 100 patients of the open MIMIC-IV demo, gathered across every MIMIC module (EHR, ED, ECG, ICU waveforms, chest X-ray, echo and notes), downloaded through the official physionet package and verified against checksums.
+keywords:
+  - "MIMIC-IV"
+  - "PhysioNet"
+  - "multimodal"
+  - "electronic health records"
+  - "ECG"
+  - "waveforms"
+  - "chest X-ray"
+  - "echocardiography"
+  - "clinical notes"
+license: MIT
+references:
+  - type: article
+    title: "MIMIC-IV, a freely accessible electronic health record dataset"
+    authors:
+      - family-names: "Johnson"
+        given-names: "Alistair E. W."
+      - family-names: "Bulgarelli"
+        given-names: "Lucas"
+      - family-names: "Shen"
+        given-names: "Lu"
+      - family-names: "Gayles"
+        given-names: "Alvin"
+      - family-names: "Shammout"
+        given-names: "Ayad"
+      - family-names: "Horng"
+        given-names: "Steven"
+      - family-names: "Pollard"
+        given-names: "Tom J."
+      - family-names: "Hao"
+        given-names: "Sicheng"
+      - family-names: "Moody"
+        given-names: "Benjamin"
+      - family-names: "Gow"
+        given-names: "Brian"
+      - family-names: "Lehman"
+        given-names: "Li-wei H."
+      - family-names: "Celi"
+        given-names: "Leo A."
+      - family-names: "Mark"
+        given-names: "Roger G."
+    journal: "Scientific Data"
+    volume: 10
+    start: 1
+    year: 2023
+    doi: 10.1038/s41597-022-01899-x
+  - type: article
+    title: "PhysioNet as a global platform for biomedical research"
+    authors:
+      - family-names: Pollard
+        given-names: Tom
+      - family-names: Moody
+        given-names: Benjamin
+      - family-names: Lehman
+        given-names: Li-wei
+      - family-names: Gow
+        given-names: Brian
+      - family-names: Fernandes
+        given-names: Chrystinne
+      - family-names: Xie
+        given-names: Chen
+      - family-names: Johnson
+        given-names: Alistair
+      - family-names: Mark
+        given-names: Roger
+      - family-names: Heldt
+        given-names: Thomas
+    journal: "Nature Health"
+    volume: 1
+    issue: 8
+    start: 792
+    end: 795
+    year: 2026
+    doi: 10.1038/s44360-026-00096-z
