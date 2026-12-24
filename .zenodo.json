@@ -1,0 +1,91 @@
+{
+  "title": "Multi-MIMIC: a local multimodal MIMIC-IV demo",
+  "upload_type": "software",
+  "description": "<p>Multi-MIMIC assembles a local multimodal MIMIC-IV demo: the 100 patients of the open MIMIC-IV demo, gathered across every MIMIC module (EHR, ED, ECG, ICU waveforms, chest X-ray, echo and notes), downloaded through the official physionet package and verified against checksums.</p>",
+  "creators": [
+    {
+      "name": "van de Water, Robin",
+      "orcid": "0000-0002-2895-4872"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "MIMIC-IV",
+    "PhysioNet",
+    "multimodal",
+    "electronic health records",
+    "ECG",
+    "waveforms",
+    "chest X-ray",
+    "echocardiography",
+    "clinical notes"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/dp1f-ex47",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/jzz5-vs76",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/4eqn-kt76",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/4nqg-sb35",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/a2mw-f949",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/jsn5-t979",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/307c-mr50",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/1n74-ne17",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.13026/C2JT1Q",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01899-x",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/s44360-026-00096-z",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
