@@ -8,6 +8,7 @@ authors:
   - family-names: "van de Water"
     given-names: "Robin"
     orcid: "https://orcid.org/0000-0002-2895-4872"
+doi: 10.5281/zenodo.25602532
 repository-code: "https://github.com/rvandewater/Multi-MIMIC"
 url: "https://github.com/rvandewater/Multi-MIMIC"
 abstract: >-

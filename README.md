@@ -7,6 +7,7 @@
 ![python](https://img.shields.io/badge/-Python_3.10--3.14-blue?logo=python&logoColor=white)
 [![data: PhysioNet](https://img.shields.io/badge/data-PhysioNet-blue)](https://physionet.org/)
 [![cite](https://img.shields.io/badge/cite-datasets-informational)](#citing)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25602532.svg)](https://doi.org/10.5281/zenodo.25602532)
 
 **Multi-MIMIC** assembles a **local multimodal MIMIC-IV demo**: the 100 patients of the open
 MIMIC-IV demo, gathered across every MIMIC module. One command downloads (or
@@ -265,16 +266,18 @@ still reads a manifest under the old name and renames it to
 
 ## Citing
 
-**This tool.** Every GitHub release of this repository is archived on [Zenodo](https://zenodo.org/); the DOI that
-covers all versions will be added here after the first archived release. GitHub's *Cite this repository* button
-reads [`CITATION.cff`](CITATION.cff).
+**This tool.** Every GitHub release of this repository is archived on [Zenodo](https://zenodo.org/); the DOI
+[10.5281/zenodo.25602532](https://doi.org/10.5281/zenodo.25602532) covers all versions and always resolves to the
+latest one. GitHub's *Cite this repository* button reads [`CITATION.cff`](CITATION.cff).
 
 ```bibtex
 @software{vandewater2026multimimic,
   author = {van de Water, Robin},
   title = {{Multi-MIMIC}: a local multimodal {MIMIC-IV} demo},
   year = {2026},
-  url = {https://github.com/rvandewater/Multi-MIMIC}
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25602532},
+  url = {https://doi.org/10.5281/zenodo.25602532}
 }
 ```
 
